@@ -152,6 +152,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .review-form textarea { resize: vertical; }
 .review-form .btn { grid-column: 1 / -1; justify-self: start; }
 .review-form .fine { grid-column: 1 / -1; font-size: .85rem; color: var(--ink-soft); margin: 0; }
+.review-form .review-error { grid-column: 1 / -1; margin: 0; padding: .6rem .75rem; border-radius: 4px; background: #fdecea; color: #a11f12; font-size: .9rem; }
+.review-form .review-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .review-done { background: #fff; color: var(--ink); padding: 1.5rem; border-radius: 4px; }
 .review-done h3 { font-family: var(--display); font-size: 1.35rem; margin: 0 0 .5rem; }
 .review-done p { color: var(--ink-soft); margin: 0; }
